@@ -11,7 +11,7 @@ final class PreviewModel: ObservableObject {
     /// Typst's error message, or nil when everything is fine.
     @Published private(set) var errorMessage: String?
 
-    private let compiler = TypstCompiler()
+    let compiler = TypstCompiler()
     private var pendingTask: Task<Void, Never>?
     private let delay: UInt64 = 400_000_000 // 0.4 seconds
 

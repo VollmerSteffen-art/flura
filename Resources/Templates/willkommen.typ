@@ -22,4 +22,10 @@ Links schreibst du, rechts siehst du sofort das fertige PDF. Gespeichert wird re
 
 == Vorlagen
 
-Oben unter *Vorlage* gibt es fertige Vorlagen für Brief, Bericht und Handout. Mit *PDF speichern* speicherst du das fertige PDF.
+Oben unter *Vorlage* gibt es fertige Vorlagen für Brief, Rechnung, Bericht und Handout. Eigene Texte sicherst du dort mit *Als eigene Vorlage sichern* und findest sie danach im selben Menü wieder.
+
+Mit *Bild einfügen* holst du ein Bild oder Logo vom Mac in den Text. Mit *PDF speichern* speicherst du das fertige PDF.
+
+== Rechnungen
+
+Die Vorlage *Rechnung* rechnet Summen und Umsatzsteuer selbst aus und steckt eine E-Rechnung (ZUGFeRD) mit ins PDF. Mit *E-Rechnung (XML)* speicherst du die E-Rechnung zusätzlich als eigene Datei. Ist beim Kunden eine Leitweg-ID eingetragen (Behörden), wird daraus eine XRechnung.
